@@ -6,6 +6,7 @@
     "user-agent-and-path",
     "rate-limiting",
     "waf",
+    "web-bot-auth",
     "captcha"
   ]
 }

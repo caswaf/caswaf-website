@@ -14,6 +14,7 @@ Rules decide what happens to a request before it is forwarded. A rule is defined
 | `URL Path` | The path, without the query string | [User-Agent and URL path](./user-agent-and-path.md) |
 | `IP Rate Limiting` | Requests per second from one address | [Rate limiting](./rate-limiting.md) |
 | `WAF` | ModSecurity SecLang rules, run by Coraza | [WAF rules](./waf.md) |
+| `Web Bot Auth` | The HTTP message signature of an agent or crawler | [Web Bot Auth](./web-bot-auth.md) |
 | `Compound` | Other rules, combined with `and` and `or` | Below |
 
 A rule holds one or more **Expressions**. For `IP`, `User-Agent` and `URL Path`, the rule matches when any of its expressions matches; to require several conditions at once, use a compound rule.

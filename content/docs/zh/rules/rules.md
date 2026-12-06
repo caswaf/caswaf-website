@@ -14,6 +14,7 @@ description: "CasWAF的规则如何工作：规则类型，把规则挂到站点
 | `URL Path` | 路径，不含查询字符串 | [User-Agent和URL路径](./user-agent-and-path.md) |
 | `IP Rate Limiting` | 同一地址每秒的请求数 | [限流](./rate-limiting.md) |
 | `WAF` | ModSecurity的SecLang规则，由Coraza运行 | [WAF规则](./waf.md) |
+| `Web Bot Auth` | 智能体或爬虫的HTTP消息签名 | [Web Bot Auth](./web-bot-auth.md) |
 | `Compound` | 其他规则，以`and`和`or`组合 | 见下文 |
 
 一条规则包含一个或多个表达式（**Expressions**）。对`IP`、`User-Agent`和`URL Path`来说，任何一个表达式匹配，规则就匹配；要同时满足几个条件，请用组合规则。
